@@ -96,9 +96,10 @@ slowly turned into building full-stack applications, exploring AI-powered system
   <img src="https://skillicons.dev/icons?i=cpp,python,c" />
 </p>
 
-📚 Libraries
+🧩 Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" />
 </p>
 
 🔧 Tools
